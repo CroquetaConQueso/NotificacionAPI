@@ -15,7 +15,7 @@ public class DetalleActivity extends AppCompatActivity {
         setContentView(R.layout.activity_detalle);
 
         TextView txtMensaje = findViewById(R.id.txtMensaje);
-        int numero = getIntent().getIntExtra("numero", 0);
+        int numero = Integer.parseInt(getIntent().getStringExtra("numero"));
         txtMensaje.setText("Se le ha notificado el número: " + numero);
     }
 }
